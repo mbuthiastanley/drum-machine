@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MK-9 Groovebox</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="drum-machine">
+  <div class="screw-tl"></div>
+  <div class="screw-tr"></div>
+
+  <div class="brand-row">
+    <div class="brand">MK<span>-9</span></div>
+    <div class="tagline">Groovebox</div>
+  </div>
+
+  <p id="display"></p>
+
+  <div id="pad-bank">
+    <button class="drum-pad" id="heater-1" data-key="Q" data-name="Heater 1">
+      Q
+      <audio class="clip" id="Q" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-1.mp3"></audio>
+    </button>
+    <button class="drum-pad" id="heater-2" data-key="W" data-name="Heater 2">
+      W
+      <audio class="clip" id="W" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-2.mp3"></audio>
+    </button>
+    <button class="drum-pad" id="heater-3" data-key="E" data-name="Heater 3">
+      E
+      <audio class="clip" id="E" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-3.mp3"></audio>
+    </button>
+
+    <button class="drum-pad" id="heater-4" data-key="A" data-name="Heater 4">
+      A
+      <audio class="clip" id="A" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-4_1.mp3"></audio>
+    </button>
+    <button class="drum-pad" id="clap" data-key="S" data-name="Clap">
+      S
+      <audio class="clip" id="S" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-6.mp3"></audio>
+    </button>
+    <button class="drum-pad" id="open-hh" data-key="D" data-name="Open-HH">
+      D
+      <audio class="clip" id="D" src="https://cdn.freecodecamp.org/curriculum/drum/Dsc_Oh.mp3"></audio>
+    </button>
+
+    <button class="drum-pad" id="kick-n-hat" data-key="Z" data-name="Kick-n'-Hat">
+      Z
+      <audio class="clip" id="Z" src="https://cdn.freecodecamp.org/curriculum/drum/Kick_n_Hat.mp3"></audio>
+    </button>
+    <button class="drum-pad" id="kick" data-key="X" data-name="Kick">
+      X
+      <audio class="clip" id="X" src="https://cdn.freecodecamp.org/curriculum/drum/RP4_KICK_1.mp3"></audio>
+    </button>
+    <button class="drum-pad" id="closed-hh" data-key="C" data-name="Closed-HH">
+      C
+      <audio class="clip" id="C" src="https://cdn.freecodecamp.org/curriculum/drum/Cev_H2.mp3"></audio>
+    </button>
+  </div>
+
+  <footer>Analog-inspired &middot; 9 pads &middot; QWE / ASD / ZXC</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
